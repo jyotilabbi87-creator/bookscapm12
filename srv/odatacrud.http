@@ -1,0 +1,29 @@
+GET  http://localhost:4004/odata/v4/librarysrv
+
+###
+GET http://localhost:4004/odata/v4/librarysrv/booksSet
+
+###
+POST http://localhost:4004/odata/v4/librarysrv/booksSet
+Content-Type: application/json
+
+{
+    "title": "Mastering SAP ABAP",
+    "author": "Ravi Kumar",
+    "price": -899.99,
+    "publishedDate": "2022-04-15T00:00:00Z",
+    "digitalCopy": true
+}
+
+###
+
+PUT http://localhost:4004/odata/v4/librarysrv/booksSet(1984f7bc-8bae-4d13-ab57-d39be95264c1)
+Content-Type: application/json
+
+{
+    "title": "Mastering SAP ABAP",
+    "author": "Ravi Kumar",
+    "price": 899.99,
+    "publishedDate": "2022-04-15T00:00:00Z",
+    "digitalCopy": true
+}
